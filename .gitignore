@@ -1,0 +1,17 @@
+# Build
+bin/
+obj/
+.vs/
+
+# User files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# App data
+tasks.json
+
+# OS
+Thumbs.db
+.DS_Store
